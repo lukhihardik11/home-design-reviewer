@@ -1,0 +1,17 @@
+{
+  "mi": {
+    "label": "Modern Indian Transitional",
+    "short": "Modern Indian",
+    "color": "#C49A6C"
+  },
+  "st": {
+    "label": "Soft Traditional",
+    "short": "Soft Traditional",
+    "color": "#7A9E7E"
+  },
+  "wm": {
+    "label": "Warm Minimal",
+    "short": "Warm Minimal",
+    "color": "#8B7355"
+  }
+}

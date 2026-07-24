@@ -1,0 +1,42 @@
+{
+  "lr": {
+    "label": "Living Room",
+    "icon": "sofa",
+    "originalPhoto": "/manus-storage/original_photo_04_e10d62c7.jpg"
+  },
+  "kt": {
+    "label": "Kitchen",
+    "icon": "cooking-pot",
+    "originalPhoto": "/manus-storage/original_photo_06_4e6ae6e5.jpg"
+  },
+  "en": {
+    "label": "Entry",
+    "icon": "door-open",
+    "originalPhoto": "/manus-storage/original_photo_10_71a6b0e8.jpg"
+  },
+  "dr": {
+    "label": "Dining Room",
+    "icon": "utensils",
+    "originalPhoto": "/manus-storage/original_photo_14_522ecbaf.jpg"
+  },
+  "bp": {
+    "label": "Basement / Pooja",
+    "icon": "lamp",
+    "originalPhoto": "/manus-storage/original_photo_30_93d3900a.jpg"
+  },
+  "pb": {
+    "label": "Primary Bedroom",
+    "icon": "bed",
+    "originalPhoto": "/manus-storage/original_photo_18_525a590c.jpg"
+  },
+  "ba": {
+    "label": "Bathroom",
+    "icon": "bath",
+    "originalPhoto": "/manus-storage/original_photo_25_db18dce0.jpg"
+  },
+  "by": {
+    "label": "Backyard",
+    "icon": "trees",
+    "originalPhoto": "/manus-storage/original_photo_40_d4cda52b.jpg"
+  }
+}

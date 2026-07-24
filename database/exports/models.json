@@ -1,0 +1,10 @@
+{
+  "bp": {
+    "label": "Gemini Nano / Banana Pro",
+    "short": "Banana Pro"
+  },
+  "gpt": {
+    "label": "GPT Image",
+    "short": "GPT"
+  }
+}
