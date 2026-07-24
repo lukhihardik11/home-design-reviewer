@@ -28,7 +28,6 @@ client/public/__manus__/
 Thumbs.db
 
 # Downloaded images (too large for Git, use Git LFS or external hosting)
-assets/images/
 
 # Debug/temp files
 *.log
