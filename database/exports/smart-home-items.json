@@ -1,0 +1,889 @@
+[
+  {
+    "id": "sw1",
+    "name": "Lutron Caseta Smart Switch (PD-6WCL)",
+    "category": "smart_switches",
+    "room": "lr",
+    "price": 54.95,
+    "store": "Amazon",
+    "protocols": [
+      "wifi"
+    ],
+    "requiresElectrician": true,
+    "neutralWireRequired": true,
+    "priority": "must_have",
+    "buyTiming": "before_move",
+    "estimatedPriceRange": null,
+    "validationStatus": "verified",
+    "description": "Single Pole/3-Way dimmer switch, works with Siri"
+  },
+  {
+    "id": "sw2",
+    "name": "Lutron Caseta Smart Switch (PD-6WCL)",
+    "category": "smart_switches",
+    "room": "kt",
+    "price": 54.95,
+    "store": "Amazon",
+    "protocols": [
+      "wifi"
+    ],
+    "requiresElectrician": true,
+    "neutralWireRequired": true,
+    "priority": "must_have",
+    "buyTiming": "before_move",
+    "estimatedPriceRange": null,
+    "validationStatus": "verified",
+    "description": "Kitchen main light control"
+  },
+  {
+    "id": "sw3",
+    "name": "Lutron Caseta Smart Switch (PD-6WCL)",
+    "category": "smart_switches",
+    "room": "dr",
+    "price": 54.95,
+    "store": "Amazon",
+    "protocols": [
+      "wifi"
+    ],
+    "requiresElectrician": true,
+    "neutralWireRequired": true,
+    "priority": "must_have",
+    "buyTiming": "before_move",
+    "estimatedPriceRange": null,
+    "validationStatus": "verified",
+    "description": "Dining room chandelier dimmer"
+  },
+  {
+    "id": "sw4",
+    "name": "Lutron Caseta Smart Switch (PD-6WCL)",
+    "category": "smart_switches",
+    "room": "pb",
+    "price": 54.95,
+    "store": "Amazon",
+    "protocols": [
+      "wifi"
+    ],
+    "requiresElectrician": true,
+    "neutralWireRequired": true,
+    "priority": "must_have",
+    "buyTiming": "before_move",
+    "estimatedPriceRange": null,
+    "validationStatus": "verified",
+    "description": "Primary bedroom main light"
+  },
+  {
+    "id": "sw5",
+    "name": "Lutron Caseta Smart Switch (PD-6WCL)",
+    "category": "smart_switches",
+    "room": "en",
+    "price": 54.95,
+    "store": "Amazon",
+    "protocols": [
+      "wifi"
+    ],
+    "requiresElectrician": true,
+    "neutralWireRequired": true,
+    "priority": "must_have",
+    "buyTiming": "before_move",
+    "estimatedPriceRange": null,
+    "validationStatus": "verified",
+    "description": "Entry hallway light"
+  },
+  {
+    "id": "sw6",
+    "name": "Leviton Decora Smart Switch (DW15S)",
+    "category": "smart_switches",
+    "room": "ba",
+    "price": 49.99,
+    "store": "Home Depot",
+    "protocols": [
+      "matter",
+      "wifi"
+    ],
+    "requiresElectrician": true,
+    "neutralWireRequired": true,
+    "priority": "must_have",
+    "buyTiming": "before_move",
+    "estimatedPriceRange": null,
+    "validationStatus": "verified",
+    "description": "Bathroom fan + light combo"
+  },
+  {
+    "id": "sw7",
+    "name": "Leviton Decora Smart Switch (DW15S)",
+    "category": "smart_switches",
+    "room": "bp",
+    "price": 49.99,
+    "store": "Home Depot",
+    "protocols": [
+      "matter",
+      "wifi"
+    ],
+    "requiresElectrician": true,
+    "neutralWireRequired": true,
+    "priority": "must_have",
+    "buyTiming": "week_1",
+    "estimatedPriceRange": null,
+    "validationStatus": "verified",
+    "description": "Basement/Pooja room light"
+  },
+  {
+    "id": "sw8",
+    "name": "Eve Light Switch",
+    "category": "smart_switches",
+    "room": "whole_home",
+    "price": 49.95,
+    "store": "Apple Store",
+    "protocols": [
+      "matter",
+      "thread",
+      "bluetooth"
+    ],
+    "requiresElectrician": false,
+    "neutralWireRequired": false,
+    "priority": "nice_to_have",
+    "buyTiming": "month_1",
+    "estimatedPriceRange": null,
+    "validationStatus": "verified",
+    "description": "No neutral wire needed, Thread-enabled"
+  },
+  {
+    "id": "sw9",
+    "name": "Eve Light Switch",
+    "category": "smart_switches",
+    "room": "whole_home",
+    "price": 49.95,
+    "store": "Apple Store",
+    "protocols": [
+      "matter",
+      "thread",
+      "bluetooth"
+    ],
+    "requiresElectrician": false,
+    "neutralWireRequired": false,
+    "priority": "nice_to_have",
+    "buyTiming": "month_1",
+    "estimatedPriceRange": null,
+    "validationStatus": "verified",
+    "description": "Spare for guest areas"
+  },
+  {
+    "id": "sw10",
+    "name": "TP-Link Kasa Smart Switch (HS200)",
+    "category": "smart_switches",
+    "room": "by",
+    "price": 29.99,
+    "store": "Amazon",
+    "protocols": [
+      "wifi"
+    ],
+    "requiresElectrician": true,
+    "neutralWireRequired": true,
+    "priority": "wait_for_sale",
+    "buyTiming": "month_3",
+    "estimatedPriceRange": null,
+    "validationStatus": "verified",
+    "description": "Backyard/patio light control"
+  },
+  {
+    "id": "sw11",
+    "name": "TP-Link Kasa Smart Switch (HS200)",
+    "category": "smart_switches",
+    "room": "whole_home",
+    "price": 29.99,
+    "store": "Amazon",
+    "protocols": [
+      "wifi"
+    ],
+    "requiresElectrician": true,
+    "neutralWireRequired": true,
+    "priority": "wait_for_sale",
+    "buyTiming": "month_3",
+    "estimatedPriceRange": null,
+    "validationStatus": "verified",
+    "description": "Garage light"
+  },
+  {
+    "id": "sw12",
+    "name": "Lutron Caseta Pico Remote",
+    "category": "smart_switches",
+    "room": "pb",
+    "price": 19.95,
+    "store": "Amazon",
+    "protocols": [
+      "wifi"
+    ],
+    "requiresElectrician": false,
+    "neutralWireRequired": false,
+    "priority": "nice_to_have",
+    "buyTiming": "week_1",
+    "estimatedPriceRange": null,
+    "validationStatus": "verified",
+    "description": "Bedside remote for bedroom lights"
+  },
+  {
+    "id": "sw13",
+    "name": "Lutron Caseta Pico Remote",
+    "category": "smart_switches",
+    "room": "lr",
+    "price": 19.95,
+    "store": "Amazon",
+    "protocols": [
+      "wifi"
+    ],
+    "requiresElectrician": false,
+    "neutralWireRequired": false,
+    "priority": "nice_to_have",
+    "buyTiming": "week_1",
+    "estimatedPriceRange": null,
+    "validationStatus": "verified",
+    "description": "Living room side table remote"
+  },
+  {
+    "id": "sw14",
+    "name": "Lutron Smart Bridge Pro",
+    "category": "smart_switches",
+    "room": "whole_home",
+    "price": 99.95,
+    "store": "Amazon",
+    "protocols": [
+      "wifi"
+    ],
+    "requiresElectrician": false,
+    "neutralWireRequired": false,
+    "priority": "must_have",
+    "buyTiming": "before_move",
+    "estimatedPriceRange": null,
+    "validationStatus": "verified",
+    "description": "Hub for all Lutron Caseta devices"
+  },
+  {
+    "id": "th1",
+    "name": "ecobee Smart Thermostat Premium",
+    "category": "thermostat",
+    "room": "whole_home",
+    "price": 249.99,
+    "store": "Amazon",
+    "protocols": [
+      "matter",
+      "wifi"
+    ],
+    "requiresElectrician": false,
+    "neutralWireRequired": false,
+    "priority": "must_have",
+    "buyTiming": "before_move",
+    "estimatedPriceRange": null,
+    "validationStatus": "verified",
+    "description": "Main floor thermostat with air quality monitor"
+  },
+  {
+    "id": "th2",
+    "name": "ecobee SmartSensor",
+    "category": "thermostat",
+    "room": "pb",
+    "price": 79.99,
+    "store": "Amazon",
+    "protocols": [
+      "bluetooth"
+    ],
+    "requiresElectrician": false,
+    "neutralWireRequired": false,
+    "priority": "nice_to_have",
+    "buyTiming": "week_1",
+    "estimatedPriceRange": null,
+    "validationStatus": "verified",
+    "description": "Bedroom temperature sensor for zone control"
+  },
+  {
+    "id": "ls1",
+    "name": "Eve Water Guard",
+    "category": "leak_sensors",
+    "room": "kt",
+    "price": 79.95,
+    "store": "Apple Store",
+    "protocols": [
+      "matter",
+      "thread"
+    ],
+    "requiresElectrician": false,
+    "neutralWireRequired": false,
+    "priority": "must_have",
+    "buyTiming": "before_move",
+    "estimatedPriceRange": null,
+    "validationStatus": "verified",
+    "description": "Under kitchen sink, 6.5ft sensing cable"
+  },
+  {
+    "id": "ls2",
+    "name": "Eve Water Guard",
+    "category": "leak_sensors",
+    "room": "ba",
+    "price": 79.95,
+    "store": "Apple Store",
+    "protocols": [
+      "matter",
+      "thread"
+    ],
+    "requiresElectrician": false,
+    "neutralWireRequired": false,
+    "priority": "must_have",
+    "buyTiming": "before_move",
+    "estimatedPriceRange": null,
+    "validationStatus": "verified",
+    "description": "Behind toilet / under vanity"
+  },
+  {
+    "id": "ls3",
+    "name": "Eve Water Guard",
+    "category": "leak_sensors",
+    "room": "whole_home",
+    "price": 79.95,
+    "store": "Apple Store",
+    "protocols": [
+      "matter",
+      "thread"
+    ],
+    "requiresElectrician": false,
+    "neutralWireRequired": false,
+    "priority": "must_have",
+    "buyTiming": "before_move",
+    "estimatedPriceRange": null,
+    "validationStatus": "verified",
+    "description": "Near water heater"
+  },
+  {
+    "id": "ls4",
+    "name": "Eve Water Guard",
+    "category": "leak_sensors",
+    "room": "whole_home",
+    "price": 79.95,
+    "store": "Apple Store",
+    "protocols": [
+      "matter",
+      "thread"
+    ],
+    "requiresElectrician": false,
+    "neutralWireRequired": false,
+    "priority": "nice_to_have",
+    "buyTiming": "week_1",
+    "estimatedPriceRange": null,
+    "validationStatus": "verified",
+    "description": "Laundry area behind washer"
+  },
+  {
+    "id": "ls5",
+    "name": "Aqara Water Leak Sensor T1",
+    "category": "leak_sensors",
+    "room": "bp",
+    "price": 19.99,
+    "store": "Amazon",
+    "protocols": [
+      "zigbee"
+    ],
+    "requiresElectrician": false,
+    "neutralWireRequired": false,
+    "priority": "wait_for_sale",
+    "buyTiming": "month_1",
+    "estimatedPriceRange": null,
+    "validationStatus": "verified",
+    "description": "Basement floor near sump"
+  },
+  {
+    "id": "lk1",
+    "name": "Yale Assure Lock 2 Touch",
+    "category": "smart_lock",
+    "room": "en",
+    "price": 279.99,
+    "store": "Amazon",
+    "protocols": [
+      "matter",
+      "thread",
+      "wifi"
+    ],
+    "requiresElectrician": false,
+    "neutralWireRequired": false,
+    "priority": "must_have",
+    "buyTiming": "before_move",
+    "estimatedPriceRange": null,
+    "validationStatus": "verified",
+    "description": "Front door, fingerprint + keypad + key"
+  },
+  {
+    "id": "lk2",
+    "name": "Yale Assure Lock 2 Keypad",
+    "category": "smart_lock",
+    "room": "whole_home",
+    "price": 229.99,
+    "store": "Amazon",
+    "protocols": [
+      "matter",
+      "thread",
+      "wifi"
+    ],
+    "requiresElectrician": false,
+    "neutralWireRequired": false,
+    "priority": "nice_to_have",
+    "buyTiming": "month_1",
+    "estimatedPriceRange": null,
+    "validationStatus": "verified",
+    "description": "Garage entry door, keypad only"
+  },
+  {
+    "id": "db1",
+    "name": "Logitech Circle View Doorbell",
+    "category": "smart_doorbell",
+    "room": "en",
+    "price": 199.99,
+    "store": "Apple Store",
+    "protocols": [
+      "wifi"
+    ],
+    "requiresElectrician": true,
+    "neutralWireRequired": false,
+    "priority": "must_have",
+    "buyTiming": "before_move",
+    "estimatedPriceRange": null,
+    "validationStatus": "verified",
+    "description": "HomeKit Secure Video, face recognition"
+  },
+  {
+    "id": "db2",
+    "name": "Eve Outdoor Cam",
+    "category": "smart_doorbell",
+    "room": "by",
+    "price": 249.95,
+    "store": "Apple Store",
+    "protocols": [
+      "wifi"
+    ],
+    "requiresElectrician": true,
+    "neutralWireRequired": false,
+    "priority": "nice_to_have",
+    "buyTiming": "month_1",
+    "estimatedPriceRange": null,
+    "validationStatus": "verified",
+    "description": "Backyard security camera with floodlight"
+  },
+  {
+    "id": "ol1",
+    "name": "Philips Hue Lily Spot Light",
+    "category": "outdoor_lights",
+    "room": "by",
+    "price": 139.99,
+    "store": "Amazon",
+    "protocols": [
+      "zigbee",
+      "matter"
+    ],
+    "requiresElectrician": false,
+    "neutralWireRequired": false,
+    "priority": "nice_to_have",
+    "buyTiming": "month_1",
+    "estimatedPriceRange": null,
+    "validationStatus": "verified",
+    "description": "Garden path accent light"
+  },
+  {
+    "id": "ol2",
+    "name": "Philips Hue Lily Spot Light",
+    "category": "outdoor_lights",
+    "room": "by",
+    "price": 139.99,
+    "store": "Amazon",
+    "protocols": [
+      "zigbee",
+      "matter"
+    ],
+    "requiresElectrician": false,
+    "neutralWireRequired": false,
+    "priority": "nice_to_have",
+    "buyTiming": "month_1",
+    "estimatedPriceRange": null,
+    "validationStatus": "verified",
+    "description": "Front walkway accent"
+  },
+  {
+    "id": "ol3",
+    "name": "Philips Hue Appear Wall Light",
+    "category": "outdoor_lights",
+    "room": "en",
+    "price": 129.99,
+    "store": "Amazon",
+    "protocols": [
+      "zigbee",
+      "matter"
+    ],
+    "requiresElectrician": true,
+    "neutralWireRequired": false,
+    "priority": "nice_to_have",
+    "buyTiming": "month_1",
+    "estimatedPriceRange": null,
+    "validationStatus": "verified",
+    "description": "Front porch wall sconce"
+  },
+  {
+    "id": "ol4",
+    "name": "Philips Hue Appear Wall Light",
+    "category": "outdoor_lights",
+    "room": "by",
+    "price": 129.99,
+    "store": "Amazon",
+    "protocols": [
+      "zigbee",
+      "matter"
+    ],
+    "requiresElectrician": true,
+    "neutralWireRequired": false,
+    "priority": "wait_for_sale",
+    "buyTiming": "month_3",
+    "estimatedPriceRange": null,
+    "validationStatus": "verified",
+    "description": "Back patio wall light"
+  },
+  {
+    "id": "ol5",
+    "name": "Philips Hue Outdoor Light Strip",
+    "category": "outdoor_lights",
+    "room": "by",
+    "price": 89.99,
+    "store": "Amazon",
+    "protocols": [
+      "zigbee",
+      "matter"
+    ],
+    "requiresElectrician": false,
+    "neutralWireRequired": false,
+    "priority": "wait_for_sale",
+    "buyTiming": "month_3",
+    "estimatedPriceRange": null,
+    "validationStatus": "verified",
+    "description": "Deck railing accent strip"
+  },
+  {
+    "id": "ol6",
+    "name": "Philips Hue Bridge",
+    "category": "outdoor_lights",
+    "room": "whole_home",
+    "price": 59.99,
+    "store": "Amazon",
+    "protocols": [
+      "zigbee",
+      "matter",
+      "wifi"
+    ],
+    "requiresElectrician": false,
+    "neutralWireRequired": false,
+    "priority": "must_have",
+    "buyTiming": "before_move",
+    "estimatedPriceRange": null,
+    "validationStatus": "verified",
+    "description": "Required hub for all Hue outdoor lights"
+  },
+  {
+    "id": "uc1",
+    "name": "Philips Hue Lightstrip Plus V4",
+    "category": "under_cabinet_lights",
+    "room": "kt",
+    "price": 79.99,
+    "store": "Amazon",
+    "protocols": [
+      "zigbee",
+      "matter"
+    ],
+    "requiresElectrician": false,
+    "neutralWireRequired": false,
+    "priority": "must_have",
+    "buyTiming": "week_1",
+    "estimatedPriceRange": null,
+    "validationStatus": "verified",
+    "description": "Under upper cabinets, 6ft strip"
+  },
+  {
+    "id": "uc2",
+    "name": "Philips Hue Lightstrip Extension",
+    "category": "under_cabinet_lights",
+    "room": "kt",
+    "price": 29.99,
+    "store": "Amazon",
+    "protocols": [
+      "zigbee",
+      "matter"
+    ],
+    "requiresElectrician": false,
+    "neutralWireRequired": false,
+    "priority": "must_have",
+    "buyTiming": "week_1",
+    "estimatedPriceRange": null,
+    "validationStatus": "verified",
+    "description": "Extension for island overhang"
+  },
+  {
+    "id": "uc3",
+    "name": "Philips Hue Lightstrip Plus V4",
+    "category": "under_cabinet_lights",
+    "room": "bp",
+    "price": 79.99,
+    "store": "Amazon",
+    "protocols": [
+      "zigbee",
+      "matter"
+    ],
+    "requiresElectrician": false,
+    "neutralWireRequired": false,
+    "priority": "nice_to_have",
+    "buyTiming": "month_1",
+    "estimatedPriceRange": null,
+    "validationStatus": "verified",
+    "description": "Pooja mandir backlight"
+  },
+  {
+    "id": "uc4",
+    "name": "Nanoleaf Essentials Lightstrip",
+    "category": "under_cabinet_lights",
+    "room": "ba",
+    "price": 39.99,
+    "store": "Apple Store",
+    "protocols": [
+      "matter",
+      "thread",
+      "bluetooth"
+    ],
+    "requiresElectrician": false,
+    "neutralWireRequired": false,
+    "priority": "nice_to_have",
+    "buyTiming": "month_1",
+    "estimatedPriceRange": null,
+    "validationStatus": "verified",
+    "description": "Under vanity ambient light"
+  },
+  {
+    "id": "uc5",
+    "name": "Nanoleaf Essentials Lightstrip",
+    "category": "under_cabinet_lights",
+    "room": "pb",
+    "price": 39.99,
+    "store": "Apple Store",
+    "protocols": [
+      "matter",
+      "thread",
+      "bluetooth"
+    ],
+    "requiresElectrician": false,
+    "neutralWireRequired": false,
+    "priority": "wait_for_sale",
+    "buyTiming": "month_3",
+    "estimatedPriceRange": null,
+    "validationStatus": "verified",
+    "description": "Bedroom headboard backlight"
+  },
+  {
+    "id": "uc6",
+    "name": "Nanoleaf Essentials Lightstrip",
+    "category": "under_cabinet_lights",
+    "room": "lr",
+    "price": 39.99,
+    "store": "Apple Store",
+    "protocols": [
+      "matter",
+      "thread",
+      "bluetooth"
+    ],
+    "requiresElectrician": false,
+    "neutralWireRequired": false,
+    "priority": "wait_for_sale",
+    "buyTiming": "month_3",
+    "estimatedPriceRange": null,
+    "validationStatus": "verified",
+    "description": "TV unit backlight"
+  },
+  {
+    "id": "gc1",
+    "name": "Meross Smart Garage Door Opener",
+    "category": "garage_controller",
+    "room": "whole_home",
+    "price": 49.99,
+    "store": "Amazon",
+    "protocols": [
+      "matter",
+      "wifi"
+    ],
+    "requiresElectrician": false,
+    "neutralWireRequired": false,
+    "priority": "must_have",
+    "buyTiming": "week_1",
+    "estimatedPriceRange": null,
+    "validationStatus": "verified",
+    "description": "Works with existing garage motor"
+  },
+  {
+    "id": "gc2",
+    "name": "Eve Energy Smart Plug",
+    "category": "garage_controller",
+    "room": "whole_home",
+    "price": 39.95,
+    "store": "Apple Store",
+    "protocols": [
+      "matter",
+      "thread"
+    ],
+    "requiresElectrician": false,
+    "neutralWireRequired": false,
+    "priority": "nice_to_have",
+    "buyTiming": "month_1",
+    "estimatedPriceRange": null,
+    "validationStatus": "verified",
+    "description": "Garage freezer power monitor"
+  },
+  {
+    "id": "ms1",
+    "name": "Eve Motion Sensor",
+    "category": "motion_sensors",
+    "room": "en",
+    "price": 39.95,
+    "store": "Apple Store",
+    "protocols": [
+      "matter",
+      "thread"
+    ],
+    "requiresElectrician": false,
+    "neutralWireRequired": false,
+    "priority": "must_have",
+    "buyTiming": "week_1",
+    "estimatedPriceRange": null,
+    "validationStatus": "verified",
+    "description": "Entry hallway auto-light trigger"
+  },
+  {
+    "id": "ms2",
+    "name": "Eve Motion Sensor",
+    "category": "motion_sensors",
+    "room": "ba",
+    "price": 39.95,
+    "store": "Apple Store",
+    "protocols": [
+      "matter",
+      "thread"
+    ],
+    "requiresElectrician": false,
+    "neutralWireRequired": false,
+    "priority": "must_have",
+    "buyTiming": "week_1",
+    "estimatedPriceRange": null,
+    "validationStatus": "verified",
+    "description": "Bathroom nightlight trigger"
+  },
+  {
+    "id": "ms3",
+    "name": "Eve Motion Sensor",
+    "category": "motion_sensors",
+    "room": "whole_home",
+    "price": 39.95,
+    "store": "Apple Store",
+    "protocols": [
+      "matter",
+      "thread"
+    ],
+    "requiresElectrician": false,
+    "neutralWireRequired": false,
+    "priority": "nice_to_have",
+    "buyTiming": "month_1",
+    "estimatedPriceRange": null,
+    "validationStatus": "verified",
+    "description": "Stairway auto-light"
+  },
+  {
+    "id": "ms4",
+    "name": "Aqara Motion Sensor P2",
+    "category": "motion_sensors",
+    "room": "by",
+    "price": 34.99,
+    "store": "Amazon",
+    "protocols": [
+      "matter",
+      "thread"
+    ],
+    "requiresElectrician": false,
+    "neutralWireRequired": false,
+    "priority": "nice_to_have",
+    "buyTiming": "month_1",
+    "estimatedPriceRange": null,
+    "validationStatus": "verified",
+    "description": "Backyard security trigger"
+  },
+  {
+    "id": "ms5",
+    "name": "Aqara Motion Sensor P2",
+    "category": "motion_sensors",
+    "room": "whole_home",
+    "price": 34.99,
+    "store": "Amazon",
+    "protocols": [
+      "matter",
+      "thread"
+    ],
+    "requiresElectrician": false,
+    "neutralWireRequired": false,
+    "priority": "wait_for_sale",
+    "buyTiming": "month_3",
+    "estimatedPriceRange": null,
+    "validationStatus": "verified",
+    "description": "Garage motion detection"
+  },
+  {
+    "id": "ms6",
+    "name": "Aqara Motion Sensor P2",
+    "category": "motion_sensors",
+    "room": "bp",
+    "price": 34.99,
+    "store": "Amazon",
+    "protocols": [
+      "matter",
+      "thread"
+    ],
+    "requiresElectrician": false,
+    "neutralWireRequired": false,
+    "priority": "wait_for_sale",
+    "buyTiming": "month_3",
+    "estimatedPriceRange": null,
+    "validationStatus": "verified",
+    "description": "Basement occupancy"
+  },
+  {
+    "id": "sp1",
+    "name": "Eve Energy Smart Plug",
+    "category": "smart_plugs",
+    "room": "lr",
+    "price": 39.95,
+    "store": "Apple Store",
+    "protocols": [
+      "matter",
+      "thread"
+    ],
+    "requiresElectrician": false,
+    "neutralWireRequired": false,
+    "priority": "nice_to_have",
+    "buyTiming": "week_1",
+    "estimatedPriceRange": null,
+    "validationStatus": "verified",
+    "description": "Living room lamp automation"
+  },
+  {
+    "id": "sp2",
+    "name": "Eve Energy Smart Plug",
+    "category": "smart_plugs",
+    "room": "pb",
+    "price": 39.95,
+    "store": "Apple Store",
+    "protocols": [
+      "matter",
+      "thread"
+    ],
+    "requiresElectrician": false,
+    "neutralWireRequired": false,
+    "priority": "nice_to_have",
+    "buyTiming": "week_1",
+    "estimatedPriceRange": null,
+    "validationStatus": "verified",
+    "description": "Bedroom fan/lamp automation"
+  }
+]

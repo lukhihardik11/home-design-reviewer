@@ -1,0 +1,52 @@
+{
+  "smart_switches": {
+    "label": "Smart Switches",
+    "icon": "ToggleRight",
+    "description": "Dimmers and on/off switches for all rooms"
+  },
+  "thermostat": {
+    "label": "Thermostat",
+    "icon": "Thermometer",
+    "description": "Climate control with zone sensing"
+  },
+  "leak_sensors": {
+    "label": "Leak Sensors",
+    "icon": "Droplets",
+    "description": "Water damage prevention at key points"
+  },
+  "smart_lock": {
+    "label": "Smart Lock",
+    "icon": "Lock",
+    "description": "Keyless entry with fingerprint and codes"
+  },
+  "smart_doorbell": {
+    "label": "Smart Doorbell",
+    "icon": "Bell",
+    "description": "Video doorbell with face recognition"
+  },
+  "outdoor_lights": {
+    "label": "Outdoor Lights",
+    "icon": "Sun",
+    "description": "Landscape and security lighting"
+  },
+  "under_cabinet_lights": {
+    "label": "Under-Cabinet Lights",
+    "icon": "Lightbulb",
+    "description": "Ambient and task lighting strips"
+  },
+  "garage_controller": {
+    "label": "Garage Controller",
+    "icon": "Car",
+    "description": "Smart garage door and power monitoring"
+  },
+  "motion_sensors": {
+    "label": "Motion Sensors",
+    "icon": "Eye",
+    "description": "Automation triggers for lights and alerts"
+  },
+  "smart_plugs": {
+    "label": "Smart Plugs",
+    "icon": "Plug",
+    "description": "Lamp and appliance automation"
+  }
+}
